@@ -80,6 +80,7 @@ Collection of awesome talos resource from the community
 - [talos-controlplane-on-k8s](https://github.com/blackliner/talos-controlplane-on-k8s) Run a Talos controlplane inside a Kubernetes cluster
 - [Talos CSR Signer](https://github.com/clastix/talos-csr-signer) gRPC Server satisfying `securityapi` signature to let Talos-based worker nodes join a kubeadm-based Kubernetes Hosted Control Plane
 - [tuppr](https://github.com/home-operations/tuppr) Kubernetes controller to upgrade Talos and Kubernetes
+- [EnvMap](https://github.com/ammar-hassoun/envmap) Self-hosted DevOps control plane with a web wizard that launches Talos Linux Kubernetes clusters on Proxmox VE as a plain Terraform or OpenTofu stack: nodes configure themselves from a config drive, then the cluster bootstraps and returns a kubeconfig
 
 </details>
 
