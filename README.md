@@ -6,14 +6,14 @@ Collection of awesome talos resource from the community
 
 - [Examples](#examples)
 - [Community Extensions](#extensions)
-- [Hardware](#Hardware)
+- [Hardware](#hardware)
 - [Libraries](#libraries)
 - [Management](#management)
 - [Talos-Based Projects](#talos-based-projects)
 - [Tools](#tools)
 - [Omni Infrastructure Providers](#omni-infra-providers)
 
-<details open><summary><h2>Examples</h2></summary>
+<details open><summary><h2 id="examples">Examples</h2></summary>
 
 - [Boot to Talos](https://github.com/cozystack/boot-to-talos) Convert any live Linux distro to Talos
 - [`nextboot-talos`](https://salsa.debian.org/debian/nextboot-talos) Convert installed Linux systems, such as a _VPSes_, to Talos
@@ -26,7 +26,7 @@ Collection of awesome talos resource from the community
 
 </details>
 
-<details open><summary><h2>Extensions</h2></summary>
+<details open><summary><h2 id="extensions">Extensions</h2></summary>
 
 - [chaosd](https://github.com/qjoly/talos.chaosd.extension/) Extension for [Chaos Mesh](https://chaos-mesh.org/)
 - [FRR](https://github.com/vitaly-zverev/frr-talos-extension) Free Range Routing for Talos including BGP
@@ -34,7 +34,7 @@ Collection of awesome talos resource from the community
 
 </details>
 
-<details open><summary><h2>Hardware</h2></summary>
+<details open><summary><h2 id="hardware">Hardware</h2></summary>
 
 - [Turing Pi v2](https://github.com/ro11net/tpi2-talos) Talos on Jetson Nano cluster
 > Orange Pi5 and Turing RK1 Are Officially Supported by Talos after 1.9
@@ -44,7 +44,7 @@ Collection of awesome talos resource from the community
 
 </details>
 
-<details open><summary><h2>Talos-Based Projects</h2></summary>
+<details open><summary><h2 id="talos-based-projects">Talos-Based Projects</h2></summary>
 
 - [cozystack](https://github.com/aenix-io/cozystack) An open-source PaaS platform for cloud providers based on Talos Linux
 - [harbor-turnkey](https://github.com/max-pfeiffer/harbor-turnkey) Harbor as a turnkey solution: running on a Kubernetes single node cluster using Talos Linux and Proxmox VE.
@@ -54,14 +54,14 @@ Collection of awesome talos resource from the community
 
 </details>
 
-<details open><summary><h2>Libraries</h2></summary>
+<details open><summary><h2 id="libraries">Libraries</h2></summary>
 
 - [talos-linux-api](https://github.com/stereobutter/talos-linux-api) 🐍 Python bindings for the Talos Linux gRPC API
 - [SideroLabs.Omni.Api](https://github.com/panoramicdata/SideroLabs.Omni.Api) .NET gRPC library for Omni
 
 </details>
 
-<details open><summary><h2>Management</h2></summary>
+<details open><summary><h2 id="management">Management</h2></summary>
 
 - [cluster-template](https://github.com/onedr0p/cluster-template) Opinionated template for deployment a talos cluster
 - [Hcloud Kubernetes](https://github.com/hcloud-k8s/terraform-hcloud-kubernetes) Terraform Module to Deploy a Highly Available, Production-Ready Talos Kubernetes Cluster on Hetzner Cloud
@@ -83,7 +83,7 @@ Collection of awesome talos resource from the community
 
 </details>
 
-<details open><summary><h2>Tools</h2></summary>
+<details open><summary><h2 id="tools">Tools</h2></summary>
 
 - [ClusterTool](https://truecharts.org/guides/clustertool/) An opinionated tool for deployment and management of Talos-Based clusters
 - [Pulumi provider](https://www.pulumi.com/registry/packages/talos/) Deploy Talos with Pulumi
@@ -99,7 +99,7 @@ Collection of awesome talos resource from the community
 
 </details>
 
-<details open><summary><h2>Omni Infra Providers</h2></summary>
+<details open><summary><h2 id="omni-infra-providers">Omni Infra Providers</h2></summary>
 
 - [Bare metal](https://github.com/siderolabs/omni-infra-provider-bare-metal) (Official)
 - [Kubevirt](https://github.com/siderolabs/omni-infra-provider-kubevirt) (Official)
