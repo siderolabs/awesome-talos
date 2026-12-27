@@ -64,6 +64,8 @@ Collection of awesome talos resource from the community
 <details open><summary><h2>Management</h2></summary>
 
 - [cluster-template](https://github.com/onedr0p/cluster-template) Opinionated template for deployment a talos cluster
+- [Contabo Cluster Autoscaler](https://github.com/hayone1/contabo-cloud-controller-manager/blob/main/docs/autoscaler.md) Cluster Autoscaler provider that adds and removes Talos worker nodes on Contabo
+- [Contabo Kubernetes](https://github.com/hayone1/terraform-contabo-kubernetes) Terraform module to deploy a Talos Kubernetes cluster on Contabo, with Cilium and Longhorn
 - [Hcloud Kubernetes](https://github.com/hcloud-k8s/terraform-hcloud-kubernetes) Terraform Module to Deploy a Highly Available, Production-Ready Talos Kubernetes Cluster on Hetzner Cloud
 - [Kangal-Patch](https://github.com/uozalp/kangal-patch) Automates rolling upgrades of Talos Linux nodes in Kubernetes clusters, handling draining, updates, and reboots safely.
 - [Kubernetes as a Service](https://github.com/kubebn/talos-proxmox-kaas) Example Terraform deployment on Proxmox
